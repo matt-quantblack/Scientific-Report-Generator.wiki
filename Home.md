@@ -11,7 +11,7 @@ Scientific Report Generator DOCS
     <li><a href="ResultTable.html">ResultTable (Class of the calculated results in a table)</a></li>
     <li><a href="SampleData.html">SampleData (Class to store all the extracted sample data)</a></li>
     <li><a href="SRGJob.html">SRGJob (The job class that holds all the data for all samples)</a></li>
-    <li><a href="SRG.html">StatCalculator (The ANOVA calculations for inference testing)</a></li>
+    <li><a href="StatCalculator.html">StatCalculator (The ANOVA calculations for inference testing)</a></li>
     
 </ul>
 </body>
