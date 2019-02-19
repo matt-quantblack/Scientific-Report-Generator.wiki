@@ -26,3 +26,10 @@ git clone https://github.com/mattfromsydney/Scientific-Report-Generator.git
 * Pydoc documentation can be found here [Docs](https://mattfromsydney.github.io/Scientific-Report-Generator/)
 
 ## 7. Read the Notes from the side panel
+
+## 8. Start
+* Start the program with SRG.py start (ideally on a separate thread, in linux use the &)
+* When a data sheet is ready to process change the name of the data sheet to start with 'PROCESS '
+* The change will be picked up and the data sheet will be processed into a report.
+* Once complete the user will be notified and can download the finished report.
+* Run SRG.py stop to stop the background process from running.
