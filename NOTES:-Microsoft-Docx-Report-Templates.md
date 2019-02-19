@@ -5,6 +5,8 @@ The report can have anything in the document and uses placeholders <<placeholder
 These are fields extracted from the details page of the data entry sheet and are typically used for report values as opposed to sample values.
 These placeholders are in the form <<Field:NameOfField>> where name of field is the name of the field in the first column of the details page on the data entry sheet.
 
+There is a special field <<Field:Date>> that will insert the current date.
+
 ## Results Tables
 Results from the data entry sheets are extracted and calculated for every sample and then compiled into several predefined tables. These tables will be injected into the report when the following placeholder commands are found
 
