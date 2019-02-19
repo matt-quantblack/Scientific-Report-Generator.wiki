@@ -23,7 +23,7 @@ git clone https://github.com/matt-quantblack/Scientific-Report-Generator.git
 * Share a folder or team drive with the new service account email address not the google account personal email address
 
 ## 6. Check out the documentation
-* Pydoc documentation can be found here [Docs](https://mattfromsydney.github.io/Scientific-Report-Generator/)
+* Pydoc documentation can be found here [Docs](https://matt-quantblack.github.io/Scientific-Report-Generator/)
 
 ## 7. Read the Notes from the side panel
 
