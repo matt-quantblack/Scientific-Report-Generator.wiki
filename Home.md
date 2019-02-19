@@ -2,7 +2,7 @@ The report generator works out of the box but you need to setup a google account
 
 Let's get started.
 ## 1. Clone this repository
-git clone https://github.com/mattfromsydney/Scientific-Report-Generator.git
+git clone https://github.com/matt-quantblack/Scientific-Report-Generator.git
 
 ## 2. Create a google account or login to an existing one
 
