@@ -1,18 +1,11 @@
-<html>
-<body>
-Scientific Report Generator DOCS
-<hr/>
-<ul>
-    <li><a href="SRG.html">SRG (Main Entry Point)</a></li>
-    <li><a href="SRGConsoleView.html">SRGConsoleView (Basic Console Messaging)</a></li>
-    <li><a href="SRGController.html">SRGController (Main controller)</a></li>
-    <li><a href="GoogleSheetsJobParser.html">GoogleSheetsJobParser (Class that processes a google sheet into a job)</a></li>
-    <li><a href="MicrosoftDocxParser.html">MicrosoftDocxParser (Class that parses the document templates)</a></li>
-    <li><a href="ResultTable.html">ResultTable (Class of the calculated results in a table)</a></li>
-    <li><a href="SampleData.html">SampleData (Class to store all the extracted sample data)</a></li>
-    <li><a href="SRGJob.html">SRGJob (The job class that holds all the data for all samples)</a></li>
-    <li><a href="StatCalculator.html">StatCalculator (The ANOVA calculations for inference testing)</a></li>
-    
-</ul>
-</body>
-</html>
+The report generator works out of the box but you need to setup a google account and enable the google drive and sheets api. A service account also needs to be setup.
+
+Let's get started.
+1. Clone this repository
+git clone https://github.com/mattfromsydney/Scientific-Report-Generator.git
+
+2. Create a google account or login to an existing one
+
+3. Register for the google API's here: https://console.developers.google.com/flows/enableapi?apiid=drive&pli=1
+
+1. test
