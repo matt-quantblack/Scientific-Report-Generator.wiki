@@ -33,3 +33,6 @@ git clone https://github.com/mattfromsydney/Scientific-Report-Generator.git
 * The change will be picked up and the data sheet will be processed into a report.
 * Once complete the user will be notified and can download the finished report.
 * Run SRG.py stop to stop the background process from running.
+* All errors are recorded in errors.log
+* All activity is recorded in activity.log
+* Current status of running background process is saved in status.txt 
