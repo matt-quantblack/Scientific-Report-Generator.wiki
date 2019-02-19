@@ -7,5 +7,16 @@ git clone https://github.com/mattfromsydney/Scientific-Report-Generator.git
 2. Create a google account or login to an existing one
 
 3. Register for the google API's here: https://console.developers.google.com/flows/enableapi?apiid=drive&pli=1
+* Create a new Project
+* Go to APIs
+* Click Enable APIS and Services
+* Enable Google Drive and Google Sheets API's
 
-1. test
+4. Create the service account and download the credentials.json
+* Click Credentials from the side menu
+* Click Create Service Account 
+* Make it project owner and give it a name, download JSON format
+* Save it in the Scientific Report Generator application folder
+
+5. Give google drive access to the service account
+* Share a folder or team drive with the new service account email address not the google account personal email address
